@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Arial, Helvetica, sans-serif">
+<rect width="920" height="560" fill="#ffffff"/>
+<text x="24" y="32" font-size="17" font-weight="bold" fill="#222">Three choices, not one adjustment</text>
+<text x="24" y="53" font-size="12.5" fill="#555">Marginal electricity of bot web traffic, TWh/yr. Each bar removes one unstated assumption from the bar above it.</text>
+<line x1="300.0" y1="68" x2="300.0" y2="330" stroke="#bbb" stroke-width="1"/>
+<text x="300.0" y="348" font-size="11" fill="#444" text-anchor="middle">0</text>
+<line x1="396.4" y1="68" x2="396.4" y2="330" stroke="#bbb" stroke-width="1"/>
+<text x="396.4" y="348" font-size="11" fill="#444" text-anchor="middle">50</text>
+<line x1="492.7" y1="68" x2="492.7" y2="330" stroke="#bbb" stroke-width="1"/>
+<text x="492.7" y="348" font-size="11" fill="#444" text-anchor="middle">100</text>
+<line x1="589.1" y1="68" x2="589.1" y2="330" stroke="#bbb" stroke-width="1"/>
+<text x="589.1" y="348" font-size="11" fill="#444" text-anchor="middle">150</text>
+<line x1="685.5" y1="68" x2="685.5" y2="330" stroke="#bbb" stroke-width="1"/>
+<text x="685.5" y="348" font-size="11" fill="#444" text-anchor="middle">200</text>
+<line x1="781.8" y1="68" x2="781.8" y2="330" stroke="#bbb" stroke-width="1"/>
+<text x="781.8" y="348" font-size="11" fill="#444" text-anchor="middle">250</text>
+<text x="565.0" y="366" font-size="11.5" fill="#444" text-anchor="middle">TWh per year</text>
+<text x="286" y="94.0" font-size="12.5" fill="#222" text-anchor="end" font-weight="bold">Naive multiply (illustrative)</text>
+<text x="286" y="108.0" font-size="10.5" fill="#666" text-anchor="end">full data-centre energy × web-app bot % × average</text>
+<rect x="300.0" y="80.0" width="495.4" height="34" fill="#b3402f" opacity="0.9"/>
+<text x="803.4" y="103.0" font-size="12.5" font-weight="bold" fill="#b3402f">257</text>
+<text x="286" y="152.0" font-size="12.5" fill="#222" text-anchor="end" font-weight="bold">Carve the energy pool</text>
+<text x="286" y="166.0" font-size="10.5" fill="#666" text-anchor="end">request-serving + server-side network only</text>
+<rect x="300.0" y="138.0" width="240.0" height="34" fill="#2c6e9c" opacity="0.9"/>
+<text x="548.0" y="161.0" font-size="12.5" font-weight="bold" fill="#2c6e9c">125</text>
+<text x="286" y="210.0" font-size="12.5" fill="#222" text-anchor="end" font-weight="bold">Use the whole-network bot frame</text>
+<text x="286" y="224.0" font-size="10.5" fill="#666" text-anchor="end">Cloudflare 32.8%, not Imperva 53%</text>
+<rect x="300.0" y="196.0" width="148.6" height="34" fill="#2c6e9c" opacity="0.9"/>
+<text x="456.6" y="219.0" font-size="12.5" font-weight="bold" fill="#2c6e9c">77</text>
+<text x="286" y="268.0" font-size="12.5" fill="#222" text-anchor="end" font-weight="bold">Allocate marginally, not on average</text>
+<text x="286" y="282.0" font-size="10.5" fill="#666" text-anchor="end">energy actually freed on a baseload system</text>
+<rect x="300.0" y="254.0" width="29.7" height="34" fill="#2c6e9c" opacity="0.9"/>
+<text x="337.7" y="277.0" font-size="12.5" font-weight="bold" fill="#2c6e9c">15</text>
+<line x1="24" y1="366" x2="896" y2="366" stroke="#e2e2e2" stroke-width="1"/>
+<text x="24" y="384" font-size="12.5" font-weight="bold" fill="#222">Detail: the bottom of the same chart, rescaled to 0 to 70 TWh</text>
+<line x1="300.0" y1="396" x2="300.0" y2="486" stroke="#bbb" stroke-width="1"/>
+<text x="300.0" y="504" font-size="11" fill="#444" text-anchor="middle">0</text>
+<line x1="373.6" y1="396" x2="373.6" y2="486" stroke="#bbb" stroke-width="1"/>
+<text x="373.6" y="504" font-size="11" fill="#444" text-anchor="middle">10</text>
+<line x1="447.2" y1="396" x2="447.2" y2="486" stroke="#bbb" stroke-width="1"/>
+<text x="447.2" y="504" font-size="11" fill="#444" text-anchor="middle">20</text>
+<line x1="520.8" y1="396" x2="520.8" y2="486" stroke="#bbb" stroke-width="1"/>
+<text x="520.8" y="504" font-size="11" fill="#444" text-anchor="middle">30</text>
+<line x1="594.4" y1="396" x2="594.4" y2="486" stroke="#bbb" stroke-width="1"/>
+<text x="594.4" y="504" font-size="11" fill="#444" text-anchor="middle">40</text>
+<line x1="668.1" y1="396" x2="668.1" y2="486" stroke="#bbb" stroke-width="1"/>
+<text x="668.1" y="504" font-size="11" fill="#444" text-anchor="middle">50</text>
+<line x1="741.7" y1="396" x2="741.7" y2="486" stroke="#bbb" stroke-width="1"/>
+<text x="741.7" y="504" font-size="11" fill="#444" text-anchor="middle">60</text>
+<line x1="815.3" y1="396" x2="815.3" y2="486" stroke="#bbb" stroke-width="1"/>
+<text x="815.3" y="504" font-size="11" fill="#444" text-anchor="middle">70</text>
+<rect x="336.2" y="404" width="463.2" height="74" fill="#eef3f7" stroke="#b9cddc" stroke-dasharray="3,3"/>
+<text x="286" y="422" font-size="12.5" fill="#222" text-anchor="end" font-weight="bold">Full band, all three ranges</text>
+<text x="286" y="438" font-size="10.5" fill="#666" text-anchor="end">5 to 68 TWh</text>
+<line x1="321.4" y1="400" x2="321.4" y2="482" stroke="#2c6e9c" stroke-width="2"/>
+<text x="327.4" y="422" font-size="10.5" fill="#2c6e9c">bottom-up centre 3</text>
+<line x1="413.5" y1="400" x2="413.5" y2="482" stroke="#2c6e9c" stroke-width="2"/>
+<text x="419.5" y="458" font-size="10.5" fill="#2c6e9c">top-down centre 15</text>
+<line x1="373.6" y1="400" x2="373.6" y2="482" stroke="#b3402f" stroke-width="2"/>
+<text x="379.6" y="440" font-size="10.5" fill="#b3402f">published headline, order 10</text>
+<text x="24" y="544" font-size="10.5" fill="#666">The two methods disagree by 5.3× on the central value while agreeing on the order of magnitude. That disagreement is the finding.</text>
+</svg>
