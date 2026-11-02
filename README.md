@@ -74,7 +74,7 @@ Versions are chained on Zenodo; the DOI above always resolves to the latest.
 
 ## Author and AI-assistance disclosure
 
-NM AI Research, [ORCID 0009-0003-4213-7769](https://orcid.org/0009-0003-4213-7769).
+NMAI Research, [ORCID 0009-0003-4213-7769](https://orcid.org/0009-0003-4213-7769).
 
 Produced with AI assistance, disclosed for transparency. The author set the
 question, the methodology, the parameter ranges, the scope and the interpretation,
