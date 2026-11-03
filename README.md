@@ -46,6 +46,7 @@ energy-proportional computing with an idle range anchored to LBNL's 2025 Update.
 ## Files
 
 - `paper_v1.2.md` and `paper_v1.2.pdf` — the paper. Also on Zenodo, [DOI 10.5281/zenodo.20512703](https://doi.org/10.5281/zenodo.20512703) (resolves to the latest version).
+- `CORRECTIONS.md`: errors found after the deposit, the deposited versions standing as published.
 - `reproduce_v1.2.py` — stdlib. Computes every figure in the paper from the documented inputs, including both method centres and the gap between them.
 - `bot_energy_inputs.csv` — every input with value, unit, role, source, source date and basis. Includes the rows deliberately **not** used in the bound, and why.
 - `bot_energy_chart.py` and `bot_energy_waterfall.svg` — the waterfall chart. The script imports its numbers from `reproduce_v1.2.py` rather than retyping them, so the chart cannot drift from the paper.
