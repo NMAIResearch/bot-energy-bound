@@ -1,0 +1,92 @@
+place,what,printed,value,rounded_to,unit,result
+Summary,"lower estimate, average request",7 TWh,7,1,TWh,up_used
+Summary,"lower estimate, heavier bot request",12 TWh,12,1,TWh,up_used_bots
+Summary,"lower estimate, heavier bot request, in world electricity",0.04%,0.04,0.01,%,up_part_of_world_bots
+Summary,"higher estimate, servers only",62 TWh,62,1,TWh,down_used_servers
+Summary,"higher estimate, middle",88 TWh,88,1,TWh,down_used
+Summary,share of bots used in both estimates,38.9%,38.9,0.1,%,bot_share
+Summary,"per request, with cooling and power supply",4.3 joules,4.3,0.1,J,wm_joules
+Summary,"per bot request at Wikimedia, with cooling",6.8 joules,6.8,0.1,J,wm_joules_bot
+Summary,per bot request that the higher estimate needs at the servers,37 joules,37,1,J,need_servers
+Summary,"higher estimate, servers only, low",39 TWh,39,1,TWh,down_used_servers_low
+Summary,"higher estimate, servers only, high",111 TWh,111,1,TWh,down_used_servers_high
+Summary,"lower estimate, low",1 TWh,1,1,TWh,up_used_low
+Summary,"lower estimate, high",34 TWh,34,1,TWh,up_used_high
+Summary,Cloudflare's part of all requests at which the two ranges would meet,17.5%,17.5,0.1,%,ranges_meet_share
+Share of bots,"bots on a fixed set of websites, 28 days to 1 June 2026",29.8%,29.8,0.1,%,fixed_june
+Share of bots,"bots on a fixed set of websites, 28 days to 30 November 2026",35.3%,35.3,0.1,%,fixed_november
+Share of bots,"the June reading of the whole network, raised by the same rise",38.9%,38.9,0.1,%,whole_network_from_own_june
+Share of bots,"bots on the fixed set, week to 22 September 2026",33.1%,33.1,0.1,%,fixed_22_sept
+Share of bots,"bots on the fixed set, week to 30 September 2026",35.7%,35.7,0.1,%,fixed_30_sept
+Share of bots,verified bots in all bot requests on Cloudflare's network,2%,2,1,%,verified_part_of_bot_requests
+Lower estimate,"bot requests a year, worldwide, middle",6.1 x 10^15,6.1e+15,1e+14,requests,bots_world
+Lower estimate,"lower estimate, average request",7.3 TWh,7.3,0.1,TWh,up_used
+Lower estimate,"lower estimate, heavier bot request",11.6 TWh,11.6,0.1,TWh,up_used_bots
+Number of requests,bot requests on Cloudflare's network,50 million,5e+07,1e+06,requests/s,bots_cf_per_s
+Number of requests,"websites behind Cloudflare, 24 December 2026",31.3%,31.3,0.1,%,cf_share_high
+Number of requests,Cloudflare's part of requests for pages in a crawl of July 2025,20%,20,1,%,crawl_pages
+Number of requests,Cloudflare's part of requests to sub-domains in the same crawl,24%,24,1,%,crawl_subdomain
+Number of requests,Cloudflare's part of requests to third parties in the same crawl,12%,12,1,%,crawl_third
+Number of requests,"bot requests a year, worldwide, low",5.0 x 10^15,5.0e+15,1e+14,requests,bots_world_low
+Number of requests,"bot requests a year, worldwide, high",7.9 x 10^15,7.9e+15,1e+14,requests,bots_world_high
+Electricity per request,"Cloudflare, mean power in 2025",25 MW,2.5e+07,1e+06,W,cf_megawatts_2025
+Electricity per request,"per request, Cloudflare, all its services, 2025",0.31 joules,0.31,0.01,J,cf_joules_2025
+Electricity per request,"Wikimedia, requests answered, November 2026","163,000 requests a second",163000,1000,requests/s,wm_requests_nov
+Electricity per request,"Wikimedia, cache servers, November 2026",35 kW,35000,1000,W,wm_cache_watts
+Electricity per request,"per request, cache servers only",0.21 joules,0.21,0.01,J,wm_joules_cache
+Electricity per request,"Wikimedia, servers that report their power","2,110 servers",2110,1,servers,wm_servers
+Electricity per request,"Wikimedia, requests answered, the same twelve months","152,000 requests a second",152000,1000,requests/s,wm_requests_year
+Electricity per request,"Wikimedia, all servers, December 2025 to November 2026",470 kW,470000,1000,W,wm_watts_year
+Electricity per request,"per request, at the servers",3.1 joules,3.1,0.1,J,wm_joules_plug
+Electricity per request,"Wikimedia, requests that reach the servers behind the cache","42,000 requests a second",42000,1000,requests/s,wm_requests_core
+Electricity per request,"Wikimedia, servers behind the cache, November 2026",461 kW,461000,1000,W,wm_core_watts
+Electricity per request,per request that reaches the servers behind the cache,11 joules,11,1,J,wm_joules_core
+Electricity per request,"OpenStreetMap, servers that report their power",42 servers,42,1,servers,osm_servers
+Electricity per request,"OpenStreetMap, requests that reach its own servers","5,400 requests a second",5400,100,requests/s,osm_requests_own
+Electricity per request,"OpenStreetMap, its own servers, November 2026",9.2 kW,9200,100,W,osm_watts
+Electricity per request,per request that reaches OpenStreetMap's own servers,1.7 joules,1.7,0.1,J,osm_joules_own
+Electricity per request,"per page view, from Wikimedia's report for 2024",66 joules,66,1,J,wm_joules_per_view_2024
+Electricity per request,"per page view, from the live data",66 joules,66,1,J,wm_joules_per_view_year
+Electricity per request,per page view,15,15,1,requests,wm_requests_per_view
+Electricity per request,"per request, cache servers only",0.2 joules,0.2,0.1,J,wm_joules_cache
+Electricity per request,"a request that no cache can answer, with cooling",16 joules,16,1,J,wm_joules_heavy
+Electricity per request,laboratory: logging a user out,0.02 joules,0.02,0.01,J,lab_lightest
+Electricity per request,laboratory: logging a user in,14.5 joules,14.5,0.1,J,lab_heaviest
+Electricity per request,"bots in Wikimedia's requests, March 2026",39%,39,1,%,wm_bot_share_requests
+Range,"OpenStreetMap's average with a delivery network like Cloudflare's, with cooling",0.7 joules,0.7,0.1,J,light_joules
+Range,if every page that a bot fetches cost a whole Wikimedia page view,16 TWh,16,1,TWh,up_used_pages
+Higher estimate,"higher estimate, networks only",26 TWh,26,1,TWh,down_used_networks
+Higher estimate,all data centres,485 TWh,485,1,TWh,dc_total_2025
+Higher estimate,"shortcut: all data centres, share in web applications",257 TWh,257,1,TWh,quick_sum
+Higher estimate,"electricity behind web requests, middle",227 TWh,227,1,TWh,pool
+Higher estimate,"only work that answers web requests, plus fixed networks",120 TWh,120,1,TWh,shortcut_pool
+Higher estimate,"electricity behind web requests, low",160 TWh,160,1,TWh,pool_low
+Higher estimate,"electricity behind web requests, high",294 TWh,294,1,TWh,pool_high
+Higher estimate,"higher estimate, low",56 TWh,56,1,TWh,down_used_low
+Higher estimate,"higher estimate, high",156 TWh,156,1,TWh,down_used_high
+The gap between the estimates,"all web requests, bots and people, at Wikimedia's average",19 TWh,19,1,TWh,all_requests_twh
+The gap between the estimates,the same in the electricity of conventional data centres,6%,6,1,%,all_requests_part
+The gap between the estimates,for each server of Wikimedia,72 requests a second,72,1,requests/s,wm_requests_per_server
+The gap between the estimates,for each such server at which the higher estimate would hold,8 requests a second,8,1,requests/s,need_requests_per_server
+The gap between the estimates,"per visitor, a small website on its own mini-computer",40 joules,40,1,J,small_site_joules_visitor
+Saving if bots stopped,"saved, lower estimate, average request",0.6 TWh,0.6,0.1,TWh,up_saved
+Saving if bots stopped,"saved, lower estimate, heavier bot request",1.0 TWh,1,0.1,TWh,up_saved_bots
+Saving if bots stopped,"saved, higher estimate, servers only",5 TWh,5,1,TWh,down_saved_servers
+Saving if bots stopped,"Wikimedia, average day in November 2026, quietest hour","139,000 requests a second",139000,1000,requests/s,day_requests_low
+Saving if bots stopped,"the same, busiest hour","189,000 requests a second",189000,1000,requests/s,day_requests_high
+Saving if bots stopped,"the same, lowest power",491 kW,491000,1000,W,day_watts_low
+Saving if bots stopped,"the same, highest power",499 kW,499000,1000,W,day_watts_high
+Saving if bots stopped,less power at Wikimedia without bots,6%,6,1,%,wm_less_power
+Saving if bots stopped,bots' part of the electricity of Wikimedia's servers,63%,63,1,%,wm_bot_part_of_power
+Saving if bots stopped,"of a server's electricity follows its load, model, low",26%,26,1,%,saved_part_model_low
+Saving if bots stopped,"of a server's electricity follows its load, model, high",54%,54,1,%,saved_part_model_high
+Prior work,higher estimate at the world average for power generation,43 million tonnes,43,1,Mt CO2,down_co2
+Prior work,the same in the CO2 from burning fuels in 2025,0.1%,0.1,0.1,%,down_co2_part
+Limits,lower estimate if Cloudflare handled 10% of all requests,19 TWh,19,1,TWh,up_used_share10
+Limits,"one answer of an AI model, 2025, low",900 joules,900,100,J,ai_answer_low
+Limits,"one answer of an AI model, 2025, high","1,200 joules",1200,100,J,ai_answer_high
+Share of bots,bot requests for each one that fetches a page,one in seven,7,1,requests,bots_per_page_request
+Electricity per request,of Wikimedia's requests are answered by the cache servers themselves,three in four,75,5,%,wm_cache_answers
+The gap between the estimates,"servers only: higher against lower, heavier bot request",five times,5,1,times,gap_servers_bots
+The gap between the estimates,"servers only: higher against lower, average request",nine times,9,1,times,gap_servers
+Saving if bots stopped,more power for 10% more requests that reach the servers behind the cache,0.9%,0.9,0.1,%,follow_core_ten

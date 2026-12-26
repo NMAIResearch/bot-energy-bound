@@ -1,0 +1,46 @@
+name,value,unit,date,kind,used_in,source,address
+cf_requests_per_s,128000000,requests/s,as of Q3 2026,read,calculation,"Cloudflare, Impact Report 2026, p. 4: 128+ million on average",https://cfl.re/impact-report-2026
+cf_requests_per_s_september,115000000,requests/s,2026-09-30,read,text only,"Cloudflare, The Internet has a second audience",https://blog.cloudflare.com/agentic-web/
+cf_requests_per_s_2025,81000000,requests/s,average of 2025,read,calculation,"Cloudflare, Radar 2025 Year in Review",https://blog.cloudflare.com/radar-2025-year-in-review/
+cf_energy_2025,219.1,GWh,2025,read,calculation,"Cloudflare, Impact Report 2026, p. 40",https://cfl.re/impact-report-2026
+verified_bots_per_week,500000000000,requests/week,2026-09-30,read,calculation,"Cloudflare, The Internet has a second audience",https://blog.cloudflare.com/agentic-web/
+bot_share_all,0.3894,share,November 2026,read,calculation,"TechnologyChecker, reading of Cloudflare Radar of 8 December 2026: all HTTP requests",https://technologychecker.io/blog/web-traffic-statistics
+bot_share_own_june,0.32787,share,28 days to 1 June 2026,read,calculation,"Cloudflare Radar, own query of 1 June 2026",https://radar.cloudflare.com
+bot_share_pages,0.5975,share,7 days to 10 December 2026,read,calculation,"Cloudflare, Radar 2026 Year in Review, bot-share.json",https://radar.cloudflare.com/year-in-review/2026/data/bot-share.json
+page_share_of_requests,0.092,share,November 2026,read,calculation,"TechnologyChecker, reading of Cloudflare Radar of 8 December 2026: HTML in all HTTP requests",https://technologychecker.io/blog/web-traffic-statistics
+bot_share_web_applications,0.53,share,2025,read,calculation,"Thales, 2026 Bad Bot Report: share of internet traffic. By TechnologyChecker's account, traffic to the applications that Thales protects",https://cpl.thalesgroup.com/resources/application-security/2026-bad-bot-report
+cf_share_low,0.20,share,2026,read,calculation,"Cloudflare, About page: about 20% of the web",https://www.cloudflare.com/about-overview/
+dc_total_2025,485,TWh,2025,read,calculation,"IEA, Key Questions on Energy and AI, p. 108",https://www.iea.org/reports/key-questions-on-energy-and-ai
+dc_conventional_2025,332,TWh,2025,read off a chart,calculation,"IEA, Key Questions on Energy and AI, Figure 1.5, p. 25",https://www.iea.org/reports/key-questions-on-energy-and-ai
+dc_ai_2025,149,TWh,2025,read off a chart,text only,"IEA, Key Questions on Energy and AI, Figure 1.5, p. 25",https://www.iea.org/reports/key-questions-on-energy-and-ai
+networks_2023,280,TWh,2023,read,text only,"IEA, Energy and AI, p. 71",https://www.iea.org/reports/energy-and-ai
+fixed_networks_2023,84,TWh,2023,read off a chart,calculation,"IEA, Energy and AI, Figure 2.15, p. 71",https://www.iea.org/reports/energy-and-ai
+world_electricity_2025,28576,TWh,2025,read,calculation,"IEA, World Energy Outlook 2026, Table A.16",https://www.iea.org/reports/world-energy-outlook-2026
+power_co2,13900,Mt CO2,2025,read,calculation,"IEA, Electricity 2026, executive summary",https://www.iea.org/reports/electricity-2026/executive-summary
+fuel_co2_2025,35833,Mt CO2,2025,read,calculation,"IEA, World Energy Outlook 2026, Table A.4a, combustion activities",https://www.iea.org/reports/world-energy-outlook-2026
+pue_world_2025,1.38,ratio,2025,read,calculation,"IEA, Key Questions on Energy and AI, p. 108",https://www.iea.org/reports/key-questions-on-energy-and-ai
+lbnl_idle_low,0.30,share of maximum power,from 2026,read,calculation,"Berkeley Lab, 2025 Update, p. 19",https://doi.org/10.71468/P1RP4F
+lbnl_idle_high,0.36,share of maximum power,2023,read,calculation,"Berkeley Lab, 2024 report, p. 26",https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report.pdf
+lbnl_load_low,0.20,share,2027,read,calculation,"Berkeley Lab, 2024 report, p. 27",https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report.pdf
+lbnl_load_high,0.50,share,2027,read,calculation,"Berkeley Lab, 2024 report, p. 27",https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report.pdf
+wm_kwh_per_million_views_2024,18.37,kWh,2024,read,calculation,"Wikimedia, Sustainability page",https://meta.wikimedia.org/wiki/Sustainability
+wm_blocked_per_day,1500000000,requests/day,March 2026,read,calculation,"Wikimedia Foundation, Quo Vadis, Crawlers?: requests blocked or throttled",https://diff.wikimedia.org/2026/03/26/quo-vadis-crawlers-progress-and-whats-next-on-safeguarding-our-infrastructure/
+wm_blocked_share_of_bots,0.30,share,March 2026,read,calculation,"Wikimedia Foundation, Quo Vadis, Crawlers?: share of the automated requests from crawlers that break its rules, taken as the share of all bot requests",https://diff.wikimedia.org/2026/03/26/quo-vadis-crawlers-progress-and-whats-next-on-safeguarding-our-infrastructure/
+wm_bot_share_of_core,0.65,share,April 2025,read,calculation,"Wikimedia Foundation, How crawlers impact the operations: at least 65% of the most expensive traffic, taken here as the share of requests and electricity behind the cache in November 2026",https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/
+lab_lightest_mwh,0.006,mWh,June 2026,read,calculation,"arXiv 2607.01246, section 6.2.1",https://arxiv.org/abs/2607.01246
+lab_heaviest_mwh,4.038,mWh,June 2026,read,calculation,"arXiv 2607.01246, section 6.2.1",https://arxiv.org/abs/2607.01246
+pool_servers_low,110,TWh,,assumed,calculation,assumption of the paper: data-centre work that answers web requests,
+pool_servers_high,210,TWh,,assumed,calculation,assumption of the paper: data-centre work that answers web requests,
+pool_networks_low,50,TWh,,assumed,calculation,assumption of the paper: fixed networks,
+wm_processor_use,0.128,share,2026-12-24 18:15 UTC,read,text only,"Wikimedia, public monitoring: average processor use of all servers, two short readings on that day",https://grafana.wikimedia.org
+crawl_cdn_pages,0.35,share,July 2025,read,calculation,"HTTP Archive, Web Almanac 2025, CDN: page requests answered by a delivery network",https://almanac.httparchive.org/en/2025/cdn
+crawl_cdn_subdomain,0.52,share,July 2025,read,calculation,"HTTP Archive, Web Almanac 2025, CDN",https://almanac.httparchive.org/en/2025/cdn
+crawl_cdn_third,0.71,share,July 2025,read,calculation,"HTTP Archive, Web Almanac 2025, CDN",https://almanac.httparchive.org/en/2025/cdn
+crawl_cf_pages,0.58,share,July 2025,read,calculation,"HTTP Archive, Web Almanac 2025, CDN: Cloudflare in those",https://almanac.httparchive.org/en/2025/cdn
+crawl_cf_subdomain,0.46,share,July 2025,read,calculation,"HTTP Archive, Web Almanac 2025, CDN",https://almanac.httparchive.org/en/2025/cdn
+crawl_cf_third,0.17,share,July 2025,read,calculation,"HTTP Archive, Web Almanac 2025, CDN",https://almanac.httparchive.org/en/2025/cdn
+small_site_kwh,9.53,kWh,3 December 2018 to 24 November 2019,read,calculation,"Low-tech Magazine, How Sustainable is a Solar Powered Website?: electricity of the server",https://solar.lowtechmagazine.com/2020/01/how-sustainable-is-a-solar-powered-website/
+small_site_visitors,865000,visitors,the same year,read,calculation,Low-tech Magazine: unique visitors,https://solar.lowtechmagazine.com/2020/01/how-sustainable-is-a-solar-powered-website/
+ai_answer_low_wh,0.24,Wh,2025,read,calculation,"IEA, Key Questions on Energy and AI, p. 33: a median text prompt, reported by Google",https://www.iea.org/reports/key-questions-on-energy-and-ai
+ai_answer_high_wh,0.34,Wh,2025,read,calculation,"IEA, Key Questions on Energy and AI, p. 33: an average query, reported by OpenAI",https://www.iea.org/reports/key-questions-on-energy-and-ai
+google_search_2009,1000,J,11 January 2009,read,text only,"Google, Powering a Google search: an average search, 1 kJ",https://googleblog.blogspot.com/2009/01/powering-google-search.html
