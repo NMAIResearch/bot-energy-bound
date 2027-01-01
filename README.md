@@ -1,15 +1,16 @@
 # Electricity for Web Bots: Two Estimates (v1.3)
 
-Data and program of the paper. It asks how much electricity goes into answering the requests of web bots, and gives two estimates.
+## Summary
 
-- **Lower estimate, the better supported one:** roughly 7 to 12 TWh a year at the servers, with a range of 1 to 34 TWh. It multiplies the number of bot requests by electricity per request, taken from live data of the Wikimedia Foundation.
-- **Higher estimate:** 62 TWh a year for servers alone and 88 TWh with networks. It gives bots their share of the electricity that data centres spend on web requests. That amount is a guess of the paper.
+This repository holds version 1.3 (26 December 2026; all versions https://doi.org/10.5281/zenodo.20512703) of the paper, data (collected 24 December 2026) and script estimating global electricity used to answer web-bot requests. The better-supported lower estimate gives roughly 7 to 12 TWh a year at servers (range 1 to 34 TWh; one TWh is a billion kilowatt-hours), multiplying Cloudflare bot traffic (38.9% of requests) by live Wikimedia server power (4.3 joules per average request, probably 6.8 per bot request). The higher estimate gives 62 TWh for servers (88 TWh with networks), using an assumed web-request total and needing 37 joules per bot request. For anyone checking bot-energy figures; needs Python 3 only.
 
-An average request at Wikimedia takes 4.3 joules with cooling, and a bot's request probably 6.8. The higher estimate would need 37 joules for every bot request. The result does not show what small websites use per request, or heavier ones such as shops, social networks, search engines and AI chatbots. One TWh is a billion kilowatt-hours.
+## What you see
+
+Wikimedia uses 4.3 joules per average request with cooling and probably 6.8 per bot request, whereas the higher estimate needs 37 joules. Results do not cover small websites or heavier sites such as shops, social networks, search engines and AI chatbots.
 
 ![Electricity per web request in joules: OpenStreetMap 0.7, Wikimedia 4.3 on average, 6.8 for a bot's request and 16 if no cache can answer; the higher estimate needs 37](bot_energy_chart.svg)
 
-The data were collected on 24 December 2026. All versions of the paper: https://doi.org/10.5281/zenodo.20512703
+---
 
 ## Not a coder? Me neither
 
@@ -35,61 +36,60 @@ passwords or keys. If you cannot open pages or run programs, give me the steps, 
 time. At the end, tell me in one sentence what you really opened or ran.
 ```
 
-## Contents
+## How it works
+
+- Lower estimate: `requests on Cloudflare's network × share of bots ÷ Cloudflare's share of the web × joules per request`
+- Higher estimate: `electricity behind web requests × share of bots`
+
+## Files
 
 | File | What it is |
 |---|---|
 | `paper_v1.3.md`, `paper_v1.3.pdf` | The paper. |
-| `reproduce_v1.3.py` | Works out both estimates and compares every calculated figure of the paper with the data. |
-| `inputs.csv` | Figures taken from sources, each with its date, source and address, and the paper's own assumptions, marked `assumed`. |
-| `paper_figures.csv` | The calculated figures as the paper prints them, with the place and the precision of each. |
-| `wikimedia_hourly.csv` | Power of all Wikimedia servers and requests answered, hour by hour, 1 November 2025 to 30 November 2026. |
-| `wikimedia_groups_nov2026.csv` | Mean power of each group of Wikimedia's servers, November 2026. |
-| `wikimedia_origin_nov2026.csv` | Requests a second that the cache passed on to the servers behind it, every six hours, 1 to 28 November 2026. |
-| `wikimedia_pageviews.csv` | Page views by people (`user`), known crawlers (`spider`) and other programs (`automated`), by month, January 2024 to November 2026. |
-| `openstreetmap_nov2026.csv` | Power of OpenStreetMap's own servers and requests a second, every six hours, November 2026. |
-| `cloudflare_fixed_sites_2026.csv` | Requests of bots and people on a fixed set of websites, day by day, 2026. 7-day averages; 1 is the busiest day. |
-| `w3techs_cloudflare_websites.csv` | Share of all websites behind Cloudflare, by month. |
-| `collect.py` | Names the public address of every answer behind the seven files above and shows how the files were made from them. |
-| `bot_energy_chart.py`, `bot_energy_chart.svg` | The chart above and the program that draws it from the data. |
-| `CORRECTIONS.md` | What was wrong in earlier versions. |
-| `LICENSE` | CC BY 4.0. |
+| `reproduce_v1.3.py` | Computes both estimates and checks every calculated paper figure against the data. |
+| `inputs.csv`, `paper_figures.csv` | Sourced figures (with dates, URLs and `assumed` flags) and printed paper figures with precision. |
+| Seven operator and web CSVs | Wikimedia, OpenStreetMap, Cloudflare and W3Techs readings; see [docs/DETAILS.md](docs/DETAILS.md#data-files). |
+| `collect.py`, `bot_energy_chart.py`, `bot_energy_chart.svg` | Public query builder, chart script and chart above. |
+| `CORRECTIONS.md`, `LICENSE` | Earlier-version corrections and CC BY 4.0 licence. |
 
-## Reproduce the figures
+## Limits
+
+- Both estimates are orders of magnitude.
+- Cloudflare's web share is counted in websites, not requests, and Cloudflare decides what counts as a bot.
+- Excludes AI-model inference triggered by requests and the client computers sending requests; does not judge which bots are worth their electricity.
+
+The paper has more under "Limits".
+
+## Reproduction
 
 ```bash
 python3 reproduce_v1.3.py
 ```
 
-It needs Python 3 and nothing else. The last line says whether all calculated figures of the paper agree with the data. If one does not, the program names it and ends with an error. To try another value, change it in `inputs.csv` and run the program again. It then names every figure that differs from the paper, as it should.
-
-## Method in one line
-
-- Lower estimate: `requests on Cloudflare's network × share of bots ÷ Cloudflare's share of the web × joules per request`
-- Higher estimate: `electricity behind web requests × share of bots`
-
-## Limits
-
-- Both estimates are orders of magnitude.
-- The share of the web behind Cloudflare is counted in websites, not in requests, and Cloudflare decides what counts as a bot.
-- Neither estimate adds anything for requests that set an AI model to work. The computers that send the requests are not counted.
-- Which bots are worth their electricity is not judged.
-
-The paper has more under "Limits".
+Needs Python 3 only. Reports whether all calculated paper figures agree with the data (exiting with an error on any mismatch). Edit any value in `inputs.csv` and re-run to inspect differences.
 
 ## Sources
 
-- `wikimedia_hourly.csv`: hourly readings from Wikimedia's public monitoring, https://grafana.wikimedia.org, read on 24 December 2026. The power comes from sensors in about 2,110 servers. The requests are the answers of its cache servers, split into text and media.
-- The other Wikimedia files: the same service, and the public count of page views at https://wikimedia.org/api/rest_v1/
-- `openstreetmap_nov2026.csv`: OpenStreetMap's public monitoring, https://prometheus.openstreetmap.org
-- `cloudflare_fixed_sites_2026.csv`: Cloudflare Radar, 2026 Year in Review, https://radar.cloudflare.com/year-in-review/2026, published under CC BY 4.0.
-- `w3techs_cloudflare_websites.csv`: W3Techs, https://w3techs.com/technologies/history_overview/proxy/all
+- `wikimedia_hourly.csv`: Wikimedia public monitoring (https://grafana.wikimedia.org, read 24 December 2026; power sensors in about 2,110 servers, cache text/media answers); other Wikimedia files also use https://wikimedia.org/api/rest_v1/
+- `openstreetmap_nov2026.csv`: OpenStreetMap public monitoring (https://prometheus.openstreetmap.org)
+- `cloudflare_fixed_sites_2026.csv`: Cloudflare Radar 2026 Year in Review (https://radar.cloudflare.com/year-in-review/2026, CC BY 4.0)
+- `w3techs_cloudflare_websites.csv`: W3Techs (https://w3techs.com/technologies/history_overview/proxy/all)
 
-`python3 collect.py --addresses` prints every query. Wikimedia's service keeps its readings for about 14 months. It drops the oldest ones used here from January 2027 on, but the files here keep them.
+`python3 collect.py --addresses` prints every query. Wikimedia retains live readings for about 14 months (dropping the oldest used here from January 2027), while the CSVs here preserve them.
 
-## AI assistance and checks
+## AI assistance and interests
 
-Written with AI assistance: Claude Opus 5.6 (Anthropic) collected the data, did the calculations and wrote the draft. Gemini 4 Neon (Google) checked the facts against the sources and gave the text its final wording. GPT-6.3 Astra (OpenAI) checked the finished text against its evidence. All three companies run bots that are counted in this traffic, so these models are not neutral, and AI errors may survive review. The author directed the work and approved this version for release. The paper names every model that helped and the interest of its maker.
+The author directed the work and approved this version for release.
+
+| Model, maker | Harness | Work done | Its maker's interest |
+|----|----|----|--------|
+| Claude Opus 5.6, Anthropic | Claude Code 2.1.354 and 2.1.358 | Collection of the data, calculations, draft, wording check | Operates bots counted in the traffic measured here; they sent the third most requests among verified bots in November 2026, by Cloudflare's data |
+| Gemini 4 Neon, Google | Antigravity 1.6.4 | Check of the facts against the sources, final wording | Operates bots counted in the traffic measured here; they sent the most requests among verified bots in November 2026, by Cloudflare's data |
+| GPT-6.3 Astra, OpenAI | Codex 0.180.0 | Check of the finished text against its evidence | Operates bots counted in the traffic measured here; they sent the fourth most requests among verified bots in November 2026, by Cloudflare's data |
+| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page | Operates bots counted in the traffic measured here; they sent the most requests among verified bots in November 2026, by Cloudflare's data |
+| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft | Operates bots counted in the traffic measured here; they sent the third most requests among verified bots in November 2026, by Cloudflare's data |
+
+These models are not neutral, and AI errors may survive review.
 
 ## Licence
 
