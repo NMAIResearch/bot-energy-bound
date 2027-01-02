@@ -77,17 +77,17 @@ Needs Python 3 only. Reports whether all calculated paper figures agree with the
 
 `python3 collect.py --addresses` prints every query. Wikimedia retains live readings for about 14 months (dropping the oldest used here from January 2027), while the CSVs here preserve them.
 
-## AI assistance and interests
+## AI assistance
 
 The author directed the work and approved this version for release.
 
-| Model, maker | Harness | Work done | Its maker's interest |
-|----|----|----|--------|
-| Claude Opus 5.6, Anthropic | Claude Code 2.1.354 and 2.1.358 | Collection of the data, calculations, draft, wording check | Operates bots counted in the traffic measured here; they sent the third most requests among verified bots in November 2026, by Cloudflare's data |
-| Gemini 4 Neon, Google | Antigravity 1.6.4 | Check of the facts against the sources, final wording | Operates bots counted in the traffic measured here; they sent the most requests among verified bots in November 2026, by Cloudflare's data |
-| GPT-6.3 Astra, OpenAI | Codex 0.180.0 | Check of the finished text against its evidence | Operates bots counted in the traffic measured here; they sent the fourth most requests among verified bots in November 2026, by Cloudflare's data |
-| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page | Operates bots counted in the traffic measured here; they sent the most requests among verified bots in November 2026, by Cloudflare's data |
-| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft | Operates bots counted in the traffic measured here; they sent the third most requests among verified bots in November 2026, by Cloudflare's data |
+| Model, maker | Harness | Work done |
+|----|----|----|
+| Claude Opus 5.6, Anthropic | Claude Code 2.1.354 and 2.1.358 | Collection of the data, calculations, draft, wording check |
+| Gemini 4 Neon, Google | Antigravity 1.6.4 | Check of the facts against the sources, final wording |
+| GPT-6.3 Astra, OpenAI | Codex 0.180.0 | Check of the finished text against its evidence |
+| Gemini 4 Neon, Google | Antigravity 1.6.5 | Draft of this page |
+| Claude Fable 5.2, Anthropic | Claude Code 2.1.358 | Planning, check of the draft |
 
 These models are not neutral, and AI errors may survive review.
 
